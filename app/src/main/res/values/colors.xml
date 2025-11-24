@@ -1,0 +1,16 @@
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+        <!-- Có thể giữ các màu khác bạn đã có -->
+        <color name="primary">#6200EE</color>      <!-- tím đậm -->
+        <color name="onPrimary">#FFFFFF</color>    <!-- chữ trắng trên nền primary -->
+        <!-- (tuỳ chọn nếu bạn dùng) -->
+        <color name="secondary">#03DAC5</color>
+        <color name="onSecondary">#000000</color>
+
+</resources>

@@ -1,0 +1,27 @@
+<resources>
+    <style name="KeyBase">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">56dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+    </style>
+
+    <style name="KeyBtn" parent="KeyBase">
+        <item name="android:backgroundTint">#E0E0E0</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="KeyOp" parent="KeyBase">
+        <item name="android:backgroundTint">#D1C4E9</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="KeyEq" parent="KeyBase">
+        <item name="android:backgroundTint">#7C4DFF</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
